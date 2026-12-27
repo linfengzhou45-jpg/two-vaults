@@ -1,0 +1,4 @@
+interface:
+  display_name: "双库 · 个人知识库搭建"
+  short_description: "用两个本地 Obsidian 仓库连接生活近况、创作灵感与项目进展"
+  default_prompt: "请用 $two-vaults 帮我在指定的新目录搭建个人知识库和自媒体库，保留已有文件。"
