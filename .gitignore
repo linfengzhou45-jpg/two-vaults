@@ -1,0 +1,15 @@
+# Keep personal notes outside the source tree. Do not add vaults here.
+.obsidian/
+.trash/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.zip
+dist/
+**/个人知识库/
+**/自媒体库/
+!skills/two-vaults/assets/starter/个人知识库/
+!skills/two-vaults/assets/starter/自媒体库/
